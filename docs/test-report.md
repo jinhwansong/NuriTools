@@ -72,13 +72,19 @@ Chrome에서 Lighthouse 12.8.2 모바일 설정으로 2026-12-14 11시 32분 KST
 - 전체 테스트 134개, 다운로드를 포함한 빌드의 웹 테스트 53개, Windows WebView2 통합 검사를 통과했다. Chrome에서 320~1440px 홈, 라이트·다크, 한국어·영어 이미지, 웹 도구 이동 및 키보드 검색을 확인했다.
 - 두 설치 파일의 Authenticode 상태는 `NotSigned`다. 공개 업로드와 설치 마법사 수동 실행은 수행하지 않았다.
 
+## 공개 저장소와 브랜드 정리 (2026-12-17)
+
+- 웹과 Windows 앱의 헤더 로고를 파비콘과 같은 마크로 바꿨다. Windows WebView2에서 앱 예시를 한국어와 영어로 캡처하고 README에 홈페이지·누리클린·누리PDF 이미지를 추가했다.
+- 전체 빌드·타입 검사·테스트 작업 24/24, 테스트 134/134와 다운로드용 웹 테스트 53/53 통과. 새 NSIS 2종을 다시 빌드하고 Windows WebView2 스모크에서 사진·문서 사본과 런처 관리 동작을 확인했다.
+- [코드 서명 안내](code-signing.md)에 현재 서명 상태와 무료 서명 심사 경로를 기록했다.
+
 ## 산출물과 미검증 범위
 
-[로컬 빌드 절차](deployment-guide.md) · [파일별 SHA-256](../apps/launcher/src-tauri/target/release/bundle/nsis/SHA256SUMS.txt)
+[로컬 빌드 절차](deployment-guide.md) · 빌드 시 생성되는 파일별 SHA-256은 아래 표에 기록했다.
 
 | 파일 | 바이트 | SHA-256 |
 | --- | ---: | --- |
-| `nuri-clean_0.1.0_x64-setup.exe` | 2,744,284 | `cf661237813eb706b6fc9c49052b012114f89c918afe29d868dd227278889c0c` |
-| `nuri-launcher_0.1.0_x64-setup.exe` | 3,459,797 | `912df5332b72fad3d626d86e9ccacc63d8f9f193d7c7b62ec6794bc69a5c114f` |
+| `nuri-clean_0.1.0_x64-setup.exe` | 2,745,344 | `0b5ab08b5730bb781318862c6bfd7881fa55f22767aa7ebe0f7cbc59bcf1da65` |
+| `nuri-launcher_0.1.0_x64-setup.exe` | 3,472,340 | `acb92a05ad630a900b582520af3bfd16a8fd575f489b3a01c08499831fbc71e3` |
 
 설치 마법사를 통한 설치·제거, Windows 탐색기에서의 긴 경로 ZIP 풀기, macOS 실기, Microsoft Office·한컴오피스에서의 문서 열기, 실제 카메라별 호환성, 스크린리더 사용자 테스트와 공개 배포는 수행하지 않았다. 빌드 중 Vite가 Lucide 모듈의 `use client` 지시문을 무시했다는 경고가 있었고, 해당 아이콘을 포함한 화면을 Chrome에서 확인했다. 온라인 설치·모델 다운로드는 제공하지 않는다.
