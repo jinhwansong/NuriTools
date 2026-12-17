@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-12T14:30:05.257Z",
+  "platform": "win32",
+  "node": "v24.22.3",
+  "sha256": {
+    "bytes": 8388608,
+    "parity": true,
+    "nodeMs": 5.176499999999997,
+    "webcryptoMs": 7.887900000000002,
+    "scope": "Node WebCrypto, not a browser"
+  },
+  "rust": {
+    "version": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+    "versionCheck": true,
+    "compileSucceeded": true,
+    "error": ""
+  },
+  "ffmpeg": {
+    "pipelineSucceeded": true,
+    "error": ""
+  },
+  "unmeasured": [
+    "Tauri/Electron/native UI size and memory",
+    "browser runtime",
+    "WebGPU",
+    "ONNX",
+    "quantization",
+    "macOS"
+  ]
+}

@@ -1,0 +1,329 @@
+/* NuriPDF Workspace — Modern Studio Light + Dark + WCAG AAA High Contrast */
+
+.pdf-workspace > *,
+.pdf-panel fieldset,
+.pdf-panel button,
+.pdf-panel .pdf-filename {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.pdf-panel fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.pdf-panel button {
+  min-height: 44px;
+  min-width: 44px;
+  justify-content: center;
+}
+
+.pdf-modes,
+.pdf-actions,
+.pdf-add,
+.pdf-list li,
+.pdf-check,
+.pdf-angle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pdf-modes,
+.pdf-actions,
+.pdf-add,
+.pdf-list li {
+  flex-wrap: wrap;
+}
+
+.pdf-modes {
+  align-items: stretch;
+  padding: 4px;
+  border-radius: var(--radius-md);
+  background: var(--surface-subtle);
+  border: 1px solid var(--line);
+  gap: 4px;
+}
+
+.pdf-modes button {
+  flex: 1 1 auto;
+  font-size: 0.9375em;
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--ink-muted);
+  transition: background-color 0.14s ease, color 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
+}
+
+.pdf-modes button:hover:not(:disabled) {
+  color: var(--ink);
+  background: var(--surface-card);
+  border-color: var(--line);
+}
+
+.pdf-modes [aria-pressed="true"] {
+  background: var(--surface-card);
+  color: var(--ink);
+  border-color: var(--line);
+  box-shadow: var(--shadow-card);
+  font-weight: 650;
+}
+
+.pdf-panel .file-zone {
+  border-color: var(--line-strong);
+}
+
+.pdf-panel .file-zone .nuri-btn {
+  min-width: min(152px, 100%);
+}
+
+.pdf-add {
+  justify-content: space-between;
+  margin-top: 16px;
+  padding: 14px 16px;
+  background: var(--surface-subtle);
+  border: 1px dashed var(--line-strong);
+  border-radius: var(--radius-md);
+  transition: border-color 0.14s ease, background-color 0.14s ease;
+}
+
+.pdf-panel [data-drag="true"] {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.pdf-editor {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  text-align: left;
+  margin-block: 16px 8px;
+  gap: 16px;
+  font-variant-numeric: tabular-nums;
+}
+
+.pdf-summary {
+  display: grid;
+  gap: 4px;
+  padding: 16px 18px;
+  background: var(--surface-subtle);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+}
+
+.pdf-summary strong:last-child {
+  color: var(--accent);
+}
+
+.pdf-editor p,
+.pdf-add p {
+  font-size: 0.9em;
+}
+
+.pdf-range {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+}
+
+.pdf-range label {
+  font-weight: 620;
+  color: var(--ink);
+}
+
+.pdf-range input {
+  flex: 1 1 9em;
+  min-width: 0;
+  min-height: 44px;
+  padding: 8px 12px;
+  font-size: 1em;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  color: var(--ink);
+  background: var(--surface-card);
+  transition: border-color 0.14s ease, box-shadow 0.14s ease;
+}
+
+.pdf-range input:focus-visible {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px var(--accent);
+}
+
+.pdf-range input::placeholder {
+  color: var(--ink-muted);
+}
+
+.pdf-range input[aria-invalid="true"] {
+  border-color: var(--alert);
+}
+
+.pdf-list {
+  list-style: none;
+  margin: 0;
+  padding: 0 4px;
+  max-height: 28rem;
+  overflow: auto;
+  border-block: 1px solid var(--line);
+}
+
+.pdf-list li {
+  padding: 12px 4px;
+  justify-content: space-between;
+}
+
+.pdf-list li + li {
+  border-top: 1px solid var(--line);
+}
+
+.pdf-list li[data-keep="false"] strong {
+  text-decoration: line-through;
+  color: var(--ink-muted);
+}
+
+.pdf-list .pdf-actions {
+  margin-left: auto;
+  gap: 4px;
+}
+
+.pdf-list .chip-btn {
+  padding-inline: 8px;
+  gap: 4px;
+}
+
+.pdf-list .pdf-icon {
+  width: 44px;
+}
+
+.pdf-up {
+  transform: rotate(180deg);
+}
+
+.pdf-check {
+  min-height: 44px;
+  cursor: pointer;
+  flex-wrap: wrap;
+  min-width: 0;
+  max-width: 100%;
+  color: var(--ink);
+}
+
+.pdf-check input {
+  margin: 0;
+  width: 22px;
+  height: 22px;
+  flex: none;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+.pdf-check strong {
+  min-width: 3.5em;
+}
+
+.pdf-thumb {
+  width: 64px;
+  height: 64px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  padding: 4px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line);
+  background: var(--surface-subtle);
+  color: var(--ink-muted);
+  overflow: hidden;
+}
+
+.pdf-thumb[data-loaded="true"] {
+  background: var(--surface-subtle);
+}
+
+.pdf-thumb img {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  background: #ffffff;
+  border-radius: 2px;
+  box-shadow: 0 0 0 1px var(--line-strong);
+  transition: transform 0.15s ease;
+}
+
+.pdf-list li[data-keep="false"] .pdf-thumb {
+  opacity: 0.45;
+}
+
+.pdf-extra-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pdf-split-zip {
+  width: 100%;
+  padding: 10px 14px;
+}
+
+.pdf-angle {
+  font-size: 0.9125em;
+  color: var(--ink-muted);
+  gap: 4px;
+}
+
+.pdf-angle svg {
+  color: var(--accent);
+}
+
+.pdf-panel [role="status"]:not(:empty),
+.pdf-panel > [role="alert"],
+.pdf-workspace .caution p + p {
+  margin-top: 12px;
+}
+
+/* High Contrast WCAG AAA Overrides */
+.nuri-shell[data-contrast="true"] :is(.pdf-modes, .pdf-summary, .pdf-add, .pdf-thumb, .pdf-range input) {
+  background: #ffffff;
+  border: 2px solid #000000;
+  color: #000000;
+  box-shadow: none;
+}
+
+.nuri-shell[data-contrast="true"] .pdf-modes [aria-pressed="true"] {
+  background: #000000;
+  color: #ffffff;
+  border-color: #000000;
+  box-shadow: none;
+}
+
+.nuri-shell[data-contrast="true"] .pdf-list li[data-keep="false"] .pdf-thumb {
+  opacity: 1;
+  border-style: dashed;
+}
+
+@media (max-width: 520px) {
+  .pdf-modes button {
+    flex-basis: 100%;
+  }
+  .pdf-list .pdf-actions {
+    margin-left: 0;
+  }
+  .pdf-list li {
+    padding-inline: 0;
+  }
+  .pdf-thumb {
+    width: 52px;
+    height: 52px;
+    padding: 3px;
+  }
+  .pdf-panel .nuri-btn {
+    padding-inline: 12px;
+  }
+  .pdf-summary {
+    padding: 12px 14px;
+  }
+}

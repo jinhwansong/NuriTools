@@ -1,0 +1,338 @@
+/* Meta-Cleaner Workspace — Modern Studio Light + Dark + WCAG AAA High Contrast */
+
+.file-work {
+  text-align: center;
+}
+
+.file-work h2 {
+  text-align: start;
+}
+
+.file-zone {
+  padding: 36px 24px;
+  border: 1.5px dashed var(--line-strong);
+  border-radius: var(--radius-lg);
+  background: var(--surface-subtle);
+  margin: 18px 0 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.file-zone[data-drag="true"] {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}
+
+.file-zone .tool-art {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-md);
+  margin-bottom: 6px;
+}
+
+.file-zone strong {
+  font-weight: 660;
+  font-size: 1.125em;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+}
+
+.file-zone p,
+.caution p,
+.local-note {
+  font-size: 0.9125em;
+}
+
+.file-zone .nuri-btn {
+  margin-top: 14px;
+  min-width: 152px;
+}
+
+.file-work .local-note,
+.guide-aside .caution {
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  text-align: left;
+}
+
+.caution strong {
+  margin-bottom: 8px;
+  font-weight: 650;
+  color: var(--ink);
+}
+
+.photo-result {
+  padding: 28px 0 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.result-thumb {
+  width: 96px;
+  height: 96px;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--line);
+  background: var(--surface-subtle);
+}
+
+.findings {
+  padding: 20px 22px;
+  width: 100%;
+  background: var(--surface-subtle);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+}
+
+.findings b {
+  font-size: 1.15em;
+  color: var(--accent);
+}
+
+.findings .result-note {
+  margin-top: 12px;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line);
+  background: var(--success-soft);
+  color: var(--success);
+  font-size: 0.9em;
+  text-align: left;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+.findings .result-note svg {
+  flex: none;
+  margin-top: 2px;
+}
+
+.photo-result .bytes {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.photo-result .inline-icon {
+  max-width: 100%;
+}
+
+.file-zone .file-limits {
+  color: var(--ink-muted);
+  font-size: 0.85em;
+}
+
+.file-work,
+.batch-files li > div,
+.batch-item-text {
+  min-width: 0;
+}
+
+.batch {
+  margin-top: 18px;
+  font-variant-numeric: tabular-nums;
+}
+
+.batch-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px 14px;
+  border-radius: var(--radius-md);
+  padding: 16px 18px;
+  text-align: left;
+  background: var(--surface-subtle);
+  border: 1px solid var(--line);
+}
+
+.batch-summary strong {
+  color: var(--ink);
+  font-size: 1.0625em;
+}
+
+.batch-summary p {
+  margin-top: 4px;
+  font-size: 0.9em;
+}
+
+.batch-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 6px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line-strong);
+  background: var(--surface-card);
+  color: var(--ink);
+  font-size: 0.875em;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: border-color 0.14s ease, background-color 0.14s ease, color 0.14s ease;
+}
+
+.batch-toggle:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.batch progress {
+  display: block;
+  width: 100%;
+  height: 8px;
+  margin-top: 12px;
+  accent-color: var(--accent);
+}
+
+.batch-files {
+  margin: 8px 0 20px;
+  padding: 0;
+  list-style: none;
+  text-align: left;
+}
+
+.batch-files li {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 6px 12px;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+
+.batch-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.batch-item-text {
+  flex: 1;
+}
+
+.batch-thumb {
+  width: 48px;
+  height: 48px;
+  flex: none;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line);
+  background: var(--surface-subtle);
+}
+
+.batch-files li > svg,
+.batch-files input {
+  justify-self: center;
+}
+
+.batch-files li > svg {
+  color: var(--ink-muted);
+}
+
+.batch-files input {
+  width: 22px;
+  height: 22px;
+  margin: 0;
+  cursor: pointer;
+  accent-color: var(--accent);
+}
+
+.batch-files strong {
+  display: block;
+  font-weight: 640;
+  color: var(--ink);
+}
+
+.batch-files p,
+.batch-help {
+  color: var(--ink-muted);
+  font-size: 0.9em;
+}
+
+.batch-files li[data-problem="true"] > svg,
+.batch-files li[data-problem="true"] p,
+.batch-files .still-warning {
+  color: var(--alert);
+}
+
+.batch-files .batch-note {
+  color: var(--success);
+  font-weight: 540;
+  margin-top: 2px;
+}
+
+.batch-files .text-action {
+  gap: 5px;
+  min-height: 44px;
+  white-space: nowrap;
+}
+
+.batch > .nuri-btn {
+  display: flex;
+  margin: 14px auto 4px;
+}
+
+.batch > .text-action {
+  min-height: 44px;
+  margin-top: 6px;
+}
+
+.batch > [role="alert"],
+.batch > p[role="status"] {
+  margin-top: 12px;
+}
+
+/* High Contrast WCAG AAA Overrides */
+.nuri-shell[data-contrast="true"] :is(
+  .file-zone,
+  .findings,
+  .batch-summary,
+  .batch-toggle,
+  .result-thumb,
+  .batch-thumb,
+  .findings .result-note
+) {
+  background: #ffffff;
+  border: 2px solid #000000;
+  color: #000000;
+}
+
+@media (max-width: 620px) {
+  .batch-files li {
+    grid-template-columns: 26px minmax(0, 1fr);
+    align-items: start;
+  }
+  .batch-files .text-action {
+    grid-column: 2;
+    justify-self: start;
+  }
+  .batch-summary {
+    padding: 14px;
+  }
+  .batch-thumb {
+    width: 44px;
+    height: 44px;
+  }
+}
+
+@media (max-width: 520px) {
+  .file-zone {
+    padding: 24px 14px;
+  }
+  .file-zone strong {
+    font-size: 1.05em;
+  }
+}

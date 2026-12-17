@@ -1,0 +1,30 @@
+{
+  "name": "@nuritools/meta-cleaner-core",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./archive": {
+      "types": "./dist/archive.d.ts",
+      "default": "./dist/archive.js"
+    },
+    "./types": {
+      "types": "./dist/types.d.ts",
+      "default": "./dist/types.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@nuritools/core-sdk": "workspace:*",
+    "@xmldom/xmldom": "0.9.12",
+    "fflate": "^0.8.2",
+    "pdf-lib": "1.17.1"
+  }
+}

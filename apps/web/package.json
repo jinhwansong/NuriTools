@@ -1,0 +1,37 @@
+{
+  "name": "@nuritools/web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 4173",
+    "build": "vite build && vite build --ssr src/render.tsx --outDir dist-ssr && node scripts/postbuild-geo-seo.mjs",
+    "preview": "vite preview --port 4173",
+    "smoke": "node scripts/smoke.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@nuritools/catalog": "workspace:*",
+    "@nuritools/core-sdk": "workspace:*",
+    "@nuritools/meta-cleaner": "workspace:*",
+    "@nuritools/meta-cleaner-core": "workspace:*",
+    "@nuritools/pdf-core": "workspace:*",
+    "@nuritools/ui": "workspace:*",
+    "fflate": "^0.8.4",
+    "jsqr": "^1.4.0",
+    "pdfjs-dist": "^6.5.438",
+    "qrcode": "^1.5.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "lighthouse": "^12.4.0",
+    "puppeteer-core": "24.43.1",
+    "vite": "^6.2.0"
+  }
+}

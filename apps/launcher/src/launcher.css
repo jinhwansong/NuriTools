@@ -1,0 +1,95 @@
+/* NuriTools Launcher — Grown-Up Editorial Bento: achromatic base + signature accents, Light + Dark + WCAG AAA High Contrast */
+
+/* Architectural 4px status badges (no candy pills) */
+.nuri-shell .nuri-badge,
+.nuri-shell .tool-list .nuri-badge {
+  border-radius: 4px;
+}
+
+.package-line,
+.actions,
+.confirm-change,
+.directory-title {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.package-line > div {
+  min-width: 0;
+  flex: 1 1 14rem;
+}
+
+.package-line h2 {
+  margin-bottom: 4px;
+  color: var(--ink);
+}
+
+.actions {
+  margin-left: auto;
+  gap: 10px;
+}
+
+.confirm-change {
+  padding: 18px 20px;
+  margin-top: 20px;
+  border-radius: var(--radius-md);
+  background: var(--surface-subtle);
+  border: 1px solid var(--accent-border);
+  border-left: 3px solid var(--accent);
+}
+
+.confirm-change strong {
+  color: var(--ink);
+  flex: 1 1 16rem;
+  min-width: 0;
+  line-height: 1.5;
+}
+
+.managed p[role="status"] {
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  font-size: 0.9125em;
+  color: var(--ink-muted);
+}
+
+.managed p[role="alert"] {
+  margin-top: 12px;
+}
+
+.directory-title {
+  justify-content: space-between;
+  margin-top: 32px;
+  margin-bottom: 12px;
+}
+
+.directory-title .search-field {
+  min-width: min(100%, 16rem);
+}
+
+.tool-list li:first-child {
+  border: none;
+  padding-top: 0;
+}
+
+.tool-list li:last-child {
+  padding-bottom: 0;
+}
+
+/* High Contrast WCAG AAA Overrides */
+.nuri-shell[data-contrast="true"] .confirm-change {
+  background: #ffffff;
+  border: 2px solid #000000;
+  color: #000000;
+}
+
+@media (max-width: 680px) {
+  .actions {
+    margin-left: 0;
+  }
+  .directory-title .search-field {
+    width: 100%;
+  }
+}

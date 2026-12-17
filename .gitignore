@@ -1,0 +1,8 @@
+node_modules/
+dist/
+dist-cli/
+dist-ssr/
+.turbo/
+target/
+apps/*/src-tauri/gen/schemas/
+*.tsbuildinfo

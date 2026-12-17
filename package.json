@@ -1,0 +1,17 @@
+{
+  "name": "nuritools-workspace",
+  "private": true,
+  "packageManager": "pnpm@12.21.0",
+  "scripts": {
+    "build": "turbo run build",
+    "build:windows": "node scripts/build-windows.mjs",
+    "test": "turbo run test",
+    "typecheck": "turbo run typecheck",
+    "poc": "node poc/run.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "turbo": "^2.5.0",
+    "typescript": "^5.8.0"
+  }
+}
