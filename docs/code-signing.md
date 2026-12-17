@@ -1,6 +1,6 @@
 ﻿# Windows Code signing policy
 
-현재 누리클린과 누리도구 런처의 Windows x64 설치 파일은 로컬 검증용이며 Authenticode 상태는 `NotSigned`입니다. 일반 Win32 설치 파일은 서명 없이 실행할 수 있는 환경도 있지만, SmartScreen 또는 기기 정책에 따라 경고가 표시되거나 실행이 제한될 수 있습니다. 서명된 신규 파일도 SmartScreen 평판이 형성되기 전에는 경고가 나타날 수 있습니다. [Microsoft SmartScreen 안내](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation)
+누리클린과 누리도구 런처의 [Windows x64 공개 시험판 v0.1.0](https://github.com/jinhwansong/NuriTools/releases/tag/v0.1.0)의 Authenticode 상태는 `NotSigned`입니다. 일반 Win32 설치 파일은 서명 없이 실행할 수 있는 환경도 있지만, SmartScreen 또는 기기 정책에 따라 경고가 표시되거나 실행이 제한될 수 있습니다. 서명된 신규 파일도 SmartScreen 평판이 형성되기 전에는 경고가 나타날 수 있습니다. [Microsoft SmartScreen 안내](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation)
 
 ## 무료 서명 후보
 
@@ -12,6 +12,20 @@
 4. 서명된 최종 설치 파일의 Authenticode 상태와 타임스탬프를 확인하고, 최종 파일로 SHA-256 목록을 다시 생성합니다. 홈페이지와 릴리스 페이지에 실제 서명 제공처, 승인 역할 및 개인정보 처리 안내를 게시합니다.
 
 요건 전체와 심사 기준은 [SignPath Foundation 조건](https://signpath.org/terms)을 따릅니다. 누리도구는 아직 해당 서비스에 신청하거나 승인받은 상태가 아닙니다.
+
+## SignPath 신청 초안
+
+**Project name:** NuriTools (누리도구)
+
+**Project, license and release:** [Public source repository](https://github.com/jinhwansong/NuriTools) · [MIT license](https://github.com/jinhwansong/NuriTools/blob/main/LICENSE) · [Windows x64 v0.1.0 prerelease](https://github.com/jinhwansong/NuriTools/releases/tag/v0.1.0)
+
+**What the project does:** NuriTools is a collection of free local utilities. Its primary Windows application, NuriClean, inspects supported photo and document metadata such as camera information, location and author properties. It writes cleaned copies locally while preserving the original files. The optional Windows launcher installs, starts and removes the bundled copy of NuriClean. The project also provides browser tools separately.
+
+**What we want to sign:** The project-built NuriClean and NuriTools Launcher Windows x64 executables and their NSIS installers. The existing public prerelease includes both installer files and a SHA-256 checksum list. The candidate CI build will use the repository's lockfiles and `pnpm run build:windows` for a reviewed commit. We intend to use SignPath's GitHub origin verification and have an authorized maintainer approve each signing request.
+
+**Privacy and support:** The Windows tools process user-selected files locally and do not require accounts. See the [user guide and screenshots](https://github.com/jinhwansong/NuriTools#readme), [third-party licenses](https://github.com/jinhwansong/NuriTools/blob/main/THIRD_PARTY_LICENSES.md) and [issue tracker](https://github.com/jinhwansong/NuriTools/issues).
+
+제출 시 소유자가 연락처를 입력하고 GitHub·SignPath MFA 상태, 검토자와 승인자 권한, 공개 유지 관리 및 평판 근거를 확인한다. 첫 공개 시험판 링크는 준비했다. Foundation 심사 결과에 따라 추가 운영 이력이 필요할 수 있다. [공식 신청 양식](https://signpath.org/apply)
 
 Microsoft Store를 통해 배포하는 MSIX는 심사 후 Microsoft가 서명합니다. 이 경로에는 Store 제출과 MSIX 패키징이 필요합니다. 자체 서명 인증서는 관리자가 신뢰를 설정한 테스트 환경에 사용할 수 있습니다. [Microsoft 코드 서명 옵션](https://learn.microsoft.com/en-au/windows/apps/package-and-deploy/code-signing-options)
 

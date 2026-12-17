@@ -12,10 +12,10 @@
 
 | 구성 | 하는 일 | 상태 |
 | --- | --- | --- |
-| 누리클린 | 사진·문서 속성을 확인하고 정보를 지운 사본 저장 | Windows x64 로컬 시험판 |
+| 누리클린 | 사진·문서 속성을 확인하고 정보를 지운 사본 저장 | Windows x64 공개 시험판 |
 | 누리도구 런처 | 포함된 누리클린을 설치·실행·제거 | Windows x64 선택형 시험판 |
 
-1. [Releases](https://github.com/jinhwansong/NuriTools/releases)에서 공개 배포가 시작되면 누리클린 설치 파일을 받을 수 있습니다. 현재는 [빌드 절차](docs/deployment-guide.md#windows-x64)로 Windows 설치 파일을 만들 수 있습니다.
+1. [v0.1.0 Windows 시험판](https://github.com/jinhwansong/NuriTools/releases/tag/v0.1.0)에서 누리클린 설치 파일이나 선택형 런처를 내려받습니다. 현재 설치 파일은 미서명 상태입니다. 릴리스에 SHA-256 목록이 있습니다. [Code signing policy](docs/code-signing.md)
 2. 누리클린을 열고 **사진 정보 지우기** 또는 **문서 정보 지우기**를 선택합니다. 처음이라면 예시 파일로 시작하세요.
 3. 파일을 놓거나 선택하고, 도구가 찾은 항목을 확인합니다.
 4. **정보를 지운 사본 저장**을 누릅니다. 여러 파일을 넣은 경우 지원되는 사본을 따로 또는 ZIP으로 저장할 수 있습니다. 공유 전 사본을 열어 결과를 확인하세요.
